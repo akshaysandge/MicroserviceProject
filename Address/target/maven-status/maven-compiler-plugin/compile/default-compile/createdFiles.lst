@@ -1,0 +1,8 @@
+com\Address\Address\AddressApplication.class
+com\Address\Address\AddressService\AddressService.class
+com\Address\Address\config\CorsConfig.class
+com\Address\Address\AddressRepo\AddressRepo.class
+com\Address\AddressRequest.class
+com\Address\AddressResponse.class
+com\Address\Address\AddressController\AddressController.class
+com\Address\Address\AddressEntity\AddressEntity.class
